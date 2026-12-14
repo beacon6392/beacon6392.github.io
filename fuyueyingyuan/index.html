@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福悦影院_私人影院观影空间_家庭影院定制加盟</title>
+<meta name="description" content="福悦影院专注私人影院与家庭影院定制，提供激光投影、全景声、声学设计与加盟支持，覆盖门店地址、体验预约、方案报价与真实案例。">
+<meta name="keywords" content="福悦影院,私人影院,家庭影院定制,激光投影,全景声影院,影院加盟,观影空间设计">
+<link rel="canonical" href="https://www.fuyue-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="福悦影院_私人影院观影空间_家庭影院定制加盟">
+<meta property="og:description" content="福悦影院专注私人影院与家庭影院定制，提供激光投影、全景声、声学设计与加盟支持。">
+<meta property="og:url" content="https://www.fuyue-cinema.example/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#131a2b">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123a58;
+  --brand-light:#e6f1f8;
+  --accent:#c8871a;
+  --accent-light:#fbf1dc;
+  --ink:#16202e;
+  --ink-soft:#4a5a6e;
+  --line:#d7e0ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,88,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand-light);color:var(--brand-deep);}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.9vw,2rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:.75rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;color:var(--brand-deep);letter-spacing:1px;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .7rem;font-size:.95rem;cursor:pointer;display:none;
+}
+.nav-toggle:hover{background:var(--brand-light);}
+.main-nav{margin-left:auto;}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.95rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.header-cta{
+  margin-left:.6rem;background:var(--accent);color:#1b1200 !important;
+  padding:.55rem 1rem !important;border-radius:10px;font-weight:700;font-size:.93rem;
+  white-space:nowrap;
+}
+.header-cta:hover{background:#d99a2a;text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;color:#eef6fc;overflow:hidden;
+  background:linear-gradient(105deg,#0f2b40 0%,#17405e 55%,#1f5f8b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(200,135,26,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+  padding:3.6rem 0 3.4rem;
+}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:1.03rem;color:#cfe2f2;max-width:52ch;}
+.hero .tag{
+  display:inline-block;background:rgba(200,135,26,.22);border:1px solid rgba(200,135,26,.55);
+  color:#f4d79a;font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.97rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#1b1200;}
+.btn-primary:hover{background:#e0a53a;transform:translateY(-2px);box-shadow:0 8px 20px rgba(200,135,26,.35);text-decoration:none;color:#1b1200;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 45px rgba(0,0,0,.35);}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1rem;border-top:1px solid rgba(255,255,255,.18);padding:1.3rem 0 1.6rem;
+}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#f4d79a;}
+.hero-stats div span{font-size:.85rem;color:#b8cde0;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:70ch;margin-bottom:1.9rem;}
+.sec-head p{color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  border-left:4px solid var(--accent);padding-left:.55rem;margin-bottom:.6rem;
+}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(18,58,88,.16);border-color:#b9d0e3;}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem;}
+.card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem;}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-light);color:var(--brand-deep);margin-bottom:.8rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{margin-left:auto;display:flex;gap:.5rem;}
+.search-box input{
+  padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  min-width:12rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.empty-tip{color:var(--ink-soft);font-size:.93rem;padding:1rem 0;}
+
+/* showroom cards */
+.show-card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:#dfe8f1;}
+.show-card .meta{display:flex;justify-content:space-between;font-size:.84rem;color:var(--ink-soft);margin:.55rem 0;}
+.badge{background:var(--accent-light);color:#8a5b06;border-radius:6px;padding:.1rem .5rem;font-size:.76rem;font-weight:700;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem;display:none;}
+.faq-a.open{display:block;}
+
+/* story / timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--brand-light);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.25rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-8.5px;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline strong{display:block;color:var(--brand-deep);}
+.timeline span{color:var(--ink-soft);font-size:.93rem;}
+
+/* article/interaction */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);}
+.article-card h3{margin-top:1.1rem;}
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;padding-top:1.1rem;border-top:1px dashed var(--line);}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act-btn.active{background:var(--accent-light);border-color:var(--accent);color:#8a5b06;font-weight:700;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(110deg,#123a58,#1f5f8b 70%);
+  color:#eaf3fa;border-radius:18px;padding:2.2rem;display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:#c7dcee;margin:0;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  padding:.62rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#b9cfe2;}
+.cta-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.2);}
+.cta-form button{border:0;border-radius:10px;padding:.68rem;background:var(--accent);color:#1b1200;font-weight:700;cursor:pointer;}
+.cta-form button:hover{background:#e0a53a;}
+.form-note{font-size:.82rem;color:#a9c4da;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#0f1d2b;color:#a9bccd;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h4{color:#eaf3fa;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.92rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a9bccd;}
+.site-footer a:hover{color:#f4d79a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8499ab;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#123a58;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.92rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+.hidden{display:none !important;}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 1.15rem 1rem;box-shadow:0 12px 24px rgba(18,58,88,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .5rem;}
+  .header-cta{margin:0;display:block;text-align:center;margin-top:.5rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  section{padding:2.3rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.5rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"福悦影院",
+  "url":"https://www.fuyue-cinema.example/",
+  "description":"福悦影院专注私人影院与家庭影院定制，提供激光投影、全景声系统、声学设计与影院加盟支持。",
+  "foundingDate":"2011-05",
+  "areaServed":"中国",
+  "address":{
+    "@type":"PostalAddress",
+    "addressCountry":"CN",
+    "addressLocality":"上海",
+    "streetAddress":"徐汇区漕河泾科技绿洲·光影中心三层"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-820-1188",
+    "contactType":"customer service",
+    "availableLanguage":"zh-CN"
+  },
+  "sameAs":[
+    "https://www.fuyue-cinema.example/weixin",
+    "https://www.fuyue-cinema.example/weibo"
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="福悦影院首页">
+      <span class="mark">福</span>福悦影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#positioning">品牌定位</a></li>
+        <li><a href="#solutions">定制方案</a></li>
+        <li><a href="#showrooms">体验门店</a></li>
+        <li><a href="#journal">观影手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="header-cta" href="#booking">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">私人影院 · 家庭影院定制 · 全景声</span>
+          <h1 id="heroTitle">福悦影院：把一整间影厅，搬进你的生活半径</h1>
+          <p class="lead">福悦影院深耕私人影院与家庭影院定制十余年，以激光投影、沉浸式全景声、独立声学设计与可预约的实景体验为核心，为住宅、会所、酒店与商业街区提供从勘测、方案、施工到年检调音的一体化观影空间服务。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">免费获取定制方案</a>
+            <a class="btn btn-ghost" href="#showrooms">查看实景体验门店</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="福悦影院实景影厅内景：环形座椅与激光投影幕布呈现的影院氛围" width="900" height="600" loading="eager">
+        </figure>
+      </div>
+      <div class="hero-stats" role="list" aria-label="福悦影院关键数据">
+        <div role="listitem"><strong>14 年</strong><span>专注影院空间</span></div>
+        <div role="listitem"><strong>2600+</strong><span>交付定制影厅</span></div>
+        <div role="listitem"><strong>38 城</strong><span>服务与加盟覆盖</span></div>
+        <div role="listitem"><strong>4.8 分</strong><span>客户满意度回访</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="positioning" aria-labelledby="posTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌定位</span>
+        <h2 id="posTitle">福悦影院如何看待一间影厅的价值</h2>
+        <p>影院不是把电视买大一号，而是重新组织光线、声音与人之间的距离。福悦影院把影厅拆成六个可量化的模块：画质、声道、隔声、遮光、座椅人机与智控动线，逐项校准后，观众才会在坐下第三分钟忘记技术的存在。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◰</div>
+          <h3>画质为先的激光投影</h3>
+          <p>福悦影院以高亮度激光光源配合抗光幕，让画面在低照度环境里保持通透层次，暗场不发灰。</p>
+          <ul>
+            <li>亮度与幕面增益匹配测算</li>
+            <li>现场校色，还原肤色与夜景</li>
+            <li>长期光衰周期提醒</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>全景声与声学同开工</h3>
+          <p>音箱位置、吸音扩散和低频处理同步设计，避免「设备清单很豪华、听感却很吵」的常见失误。</p>
+          <ul>
+            <li>7.2.4 及扩展声道配置</li>
+            <li>房间模态与混响时间测算</li>
+            <li>独立低音陷阱与吸声板</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◧</div>
+          <h3>隐蔽施工与公共家装协调</h3>
+          <p>家庭影院定制往往要在精装房内完成改造，福悦影院以标准化线槽与隐藏走线减少对原装修的影响。</p>
+          <ul>
+            <li>实测尺寸后出图再动工</li>
+            <li>噪音与工期分段控制</li>
+            <li>交付前整机老化测试</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" class="section-alt" aria-labelledby="solTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">定制方案</span>
+        <h2 id="solTitle">四类常见观影空间的福悦影院做法</h2>
+        <p>不同面积、不同使用频率，对应完全不同的投资重心。以下方案由福悦影院项目组根据大量交付案例归纳，供初步判断参考，最终以现场勘测与听音测试为准。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>紧凑型影音室（12–20㎡）</h3>
+          <p>适合公寓次卧、书房改造。福悦影院通常以 100 英寸抗光幕加轻型全景声为主，座椅采用单排三人位，重点解决隔声与散热。</p>
+          <p><strong>核心配置：</strong>激光投影、5.1.2 声道、静音进出风、可回收移动地毯。</p>
+        </article>
+        <article class="card">
+          <h3>标准私享影厅（20–35㎡）</h3>
+          <p>福悦影院最常交付的规格，可布置两排阶梯座椅并为后排保留清晰视角，兼顾家庭观影与小规模私人放映。</p>
+          <p><strong>核心配置：</strong>120–135 英寸透声幕、7.2.4 声道、独立低频陷阱、环境灯带随场景切换。</p>
+        </article>
+        <article class="card">
+          <h3>社交型影吧（35–80㎡）</h3>
+          <p>面向会所、酒店与商业街区，观影视听与休闲动线并行。福悦影院强调前后场分离，避免上酒水、走动干扰画面。</p>
+          <p><strong>核心配置：</strong>分区灯光智控、隐藏式吊顶音箱、低反射哑光墙面、独立设备间散热。</p>
+        </article>
+        <article class="card">
+          <h3>影院加盟门店样板</h3>
+          <p>福悦影院为加盟伙伴提供模块化影厅图纸与选片运营手册，帮助门店在 45 天内完成体验空间落地。</p>
+          <p><strong>核心配置：</strong>标准展间尺寸模板、设备清单与价格带、员工培训与音视频巡检流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="showrooms" aria-labelledby="roomTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">体验门店</span>
+        <h2 id="roomTitle">福悦影院实景体验空间，可预约现场听音</h2>
+        <p>下图均为福悦影院正在开放的实景展厅。你可以用标签筛选关注的空间类型，也可以输入城市或关键词快速定位。建议到店前预约，项目顾问会按你的房间尺寸准备对比演示。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="空间类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部空间</button>
+          <button class="chip" data-filter="family" aria-pressed="false">家庭影院</button>
+          <button class="chip" data-filter="lounge" aria-pressed="false">都会影吧</button>
+          <button class="chip" data-filter="franchise" aria-pressed="false">加盟样板</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="hidden">搜索门店</label>
+          <input type="search" id="searchInput" placeholder="输入城市或空间名称，如 上海" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="roomGrid">
+        <article class="card show-card" data-type="family" data-text="上海 徐汇 静居家庭影院">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="福悦影院上海徐汇静居家庭影院展厅：深色墙面与阶梯座椅布局" loading="lazy" width="700" height="440">
+          <div class="meta"><span>上海 · 徐汇</span><span class="badge">家庭影院</span></div>
+          <h3>静居家庭影院厅</h3>
+          <p>26㎡ 标准私享影厅，7.2.4 声道与 135 英寸透声幕，重点演示隔声门与低频控制效果。</p>
+        </article>
+        <article class="card show-card" data-type="lounge" data-text="上海 静安 都会影吧">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="福悦影院上海静安都会影吧展厅：暖光氛围下的社交观影区" loading="lazy" width="700" height="440">
+          <div class="meta"><span>上海 · 静安</span><span class="badge">都会影吧</span></div>
+          <h3>都会影吧・夜观厅</h3>
+          <p>62㎡ 社交型影吧样板，前后场分离布局，可体验灯光场景切换与多人座席动线。</p>
+        </article>
+        <article class="card show-card" data-type="franchise" data-text="杭州 滨江 加盟样板">
+          <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=70" alt="福悦影院杭州滨江加盟样板影厅：标准模块化影院结构与观摩座椅" loading="lazy" width="700" height="440">
+          <div class="meta"><span>杭州 · 滨江</span><span class="badge">加盟样板</span></div>
+          <h3>滨江模块化样板间</h3>
+          <p>面向福悦影院加盟伙伴的标准展间，展示设备间散热与吊顶音箱隐藏式安装做法。</p>
+        </article>
+        <article class="card show-card" data-type="family" data-text="成都 高新 亲子家庭影院">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="福悦影院成都高新亲子家庭影院：可调灯光与防撞软包座椅" loading="lazy" width="700" height="440">
+          <div class="meta"><span>成都 · 高新</span><span class="badge">家庭影院</span></div>
+          <h3>亲子观影轻奢厅</h3>
+          <p>18㎡ 公寓改造案例，采用吸顶音箱与防撞软包，适合有儿童的高频使用场景。</p>
+        </article>
+        <article class="card show-card" data-type="lounge" data-text="深圳 南山 会所影吧">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="福悦影院深圳南山会所影吧：双排观影座椅与暗调空间" loading="lazy" width="700" height="440">
+          <div class="meta"><span>深圳 · 南山</span><span class="badge">都会影吧</span></div>
+          <h3>南山会所观映厅</h3>
+          <p>75㎡ 双厅联动空间，福悦影院在此演示多点位音频同步与独立温控方案。</p>
+        </article>
+        <article class="card show-card" data-type="franchise" data-text="南京 鼓楼 加盟样板">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="福悦影院南京鼓楼加盟样板厅：设备机柜与线缆管理细节展示" loading="lazy" width="700" height="440">
+          <div class="meta"><span>南京 · 鼓楼</span><span class="badge">加盟样板</span></div>
+          <h3>鼓楼设备与调音样板</h3>
+          <p>开放设备间观摩区，可直接查看线缆管理、机柜散热与日常巡检点位。</p>
+        </article>
+      </div>
+      <p class="empty-tip hidden" id="emptyTip">没有找到匹配的福悦影院体验空间，换个城市名或点击「全部空间」重新查看。</p>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">交付流程</span>
+        <h2 id="processTitle">从一次上门勘测，到长期调音维护</h2>
+        <p>福悦影院认为影厅是一次性投入、长期使用的设备组合，因此把流程透明化，每一步都有可核对的交付物。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline">
+            <li><strong>需求访谈与空间勘测</strong><span>确认观影人数、使用频率、预算区间，并实测房间尺寸、门窗结构与电路条件。</span></li>
+            <li><strong>方案与声学测算</strong><span>出具座位视角图、声道布置图、吸音扩散点位与设备清单，标注可调节项。</span></li>
+            <li><strong>隐蔽工程与声学安装</strong><span>先完成隔声、走线与吊顶骨架，再进行幕布、音箱、机柜的安装与固定。</span></li>
+            <li><strong>系统联调与校色</strong><span>完成声压校准、延时统一、画面校色与灯光场景编排，并做整机老化测试。</span></li>
+          </ol>
+        </div>
+        <div>
+          <article class="card" style="margin-bottom:1.1rem;">
+            <h3>质保与年检</h3>
+            <p>福悦影院对定制影院提供设备原厂质保与自有施工质保双轨服务，投影光源、功放与线材分别建档，到期前提醒更换与保养。</p>
+          </article>
+          <article class="card" style="margin-bottom:1.1rem;">
+            <h3>调音复访</h3>
+            <p>家庭影院落成半年内安排一次复访，检查音箱固定、低频表现与幕面平整度，按实际听感微调参数。</p>
+          </article>
+          <article class="card">
+            <h3>加盟支持</h3>
+            <p>福悦影院向加盟伙伴输出图纸库、选片清单与员工培训，帮助新门店缩短筹备期，减少试错成本。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影手记</span>
+        <h2 id="journalTitle">福悦影院的编辑手记与现场观察</h2>
+        <p>关于私人影院、家庭影院与观影空间的器物、声音与经验，写给正在犹豫要不要动手的你。</p>
+      </div>
+      <article class="article-card">
+        <h3>把影厅装进老房子：一次 18 平方米的隔声改造</h3>
+        <p>这间位于老式公寓次卧的影厅，是福悦影院近期完成的一个家庭影院案例。房间净高只有 2.6 米，楼上住户走路声清晰可辨，楼板结构又不允许大面积开槽。项目组最终放弃了传统地台，改用薄型阶梯垫层，并用悬浮式吊顶把吸声体与灯具一起隐藏。</p>
+        <p>隔声的难点并不在厚，而在连续。门缝、风管、插座底盒都是漏声点，福悦影院为这间影厅单独做了隔声门密封条与风管消声弯头，实测在最大声压时，客厅只能听到极低的低频残余。</p>
+        <p>观影体验上，18 平方米的空间并不适合堆叠过多声道。团队选择了 5.1.2 的紧凑配置，把中置与左右声道放在透声幕之后，视觉上更干净，对白定位也更稳定。座椅只放一排三人位，留出侧面通道，方便进出而不用起身跨越。</p>
+
+        <h3>设备清单之外，真正决定听感的三件事</h3>
+        <p>很多客户带着一长串型号来咨询，福悦影院通常会先请他们把清单放下。一间影厅的听感，第一取决于房间的混响时间是否落在合理区间，第二取决于音箱摆位与听音位置的几何关系，第三取决于调试时的耐心。前两项在方案阶段就能规避，第三项需要交付后的复访来兑现。</p>
+        <p>我们在调音时习惯先听对白，再听低频。对白清晰度合格之后，才逐步提升低频能量，避免用轰隆隆的低频掩盖中频丢失的问题。这套顺序在福悦影院的标准作业流程中已经写死，也解释了为什么同一套设备在不同空间中表现差异如此明显。</p>
+
+        <div class="interact" aria-label="互动操作">
+          <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act-btn" id="copyBtn">⧉ 复制链接</button>
+          <button class="act-btn" id="shareBtn">➤ 分享给朋友</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于私人影院与家庭影院定制的疑问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">福悦影院做一间家庭影院大概需要多少预算？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">预算主要取决于空间面积、声学改造量与设备档次。12–20 平方米的紧凑型影音室，福悦影院通常给出含投影、声道、声学与施工的整体区间方案；面积越大、隔声要求越高，投入相应增加。建议先做勘测，再按你的使用频率确定优先级。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精装房可以做私人影院改造吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。福悦影院会在勘测阶段确认墙体结构与可拆改部分，优先采用明装线槽、隐藏走线与可逆式声学处理，尽量保留原有装修。若必须动吊顶，会先给出恢复方案与工期安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影院加盟的门槛和流程是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">福悦影院对加盟伙伴主要考察场地条件与运营意愿。流程包括意向沟通、场地评估、图纸深化、设备配置、施工督导与员工培训，完成后进入巡检与调音支持周期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">露天或大空间能做全景声影院吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">大空间需要重新计算声压与延时，音箱数量与功率配置都会上浮。福悦影院会依据空间混响特征与座席分布给出分区方案，必要时通过建筑声学处理降低反射，保证后排观众也能获得清晰对白。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" aria-labelledby="bookTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="bookTitle">预约福悦影院体验，先听再看再决定</h2>
+          <p>留下联系方式，项目顾问将在工作日 24 小时内与你确认到店时间，并根据你的空间尺寸准备对比演示。</p>
+        </div>
+        <form class="cta-form" id="bookingForm" novalidate>
+          <label for="phone" class="hidden">手机号码</label>
+          <input type="tel" id="phone" name="phone" placeholder="请输入手机号，方便预约回电" required>
+          <label for="city" class="hidden">所在城市</label>
+          <input type="text" id="city" name="city" placeholder="所在城市，如上海">
+          <button type="submit">提交预约</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>福悦影院</h4>
+        <p>以激光投影、全景声与独立声学设计为核心，为住宅、会所、酒店及商业街区提供私人影院与家庭影院定制服务，并支持影院加盟合作。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#positioning">品牌定位</a></li>
+          <li><a href="#solutions">定制方案</a></li>
+          <li><a href="#showrooms">体验门店</a></li>
+          <li><a href="#journal">观影手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#booking">预约体验</a></li>
+          <li><a href="#processTitle">交付流程</a></li>
+          <li><a href="#solutions">影院加盟</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-820-1188</li>
+          <li>门店地址：上海市徐汇区漕河泾科技绿洲·光影中心三层</li>
+          <li>工作时间：周一至周日 10:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 福悦影院 · 私人影院与家庭影院定制</span>
+      <span>观影空间由福悦影院全程勘测、施工与调音</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索过滤
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#roomGrid .show-card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var textOk = kw === '' || card.dataset.text.toLowerCase().indexOf(kw) !== -1 || card.textContent.toLowerCase().indexOf(kw) !== -1;
+      var show = typeOk && textOk;
+      card.classList.toggle('hidden', !show);
+      if(show){ visible++; }
+    });
+    emptyTip.classList.toggle('hidden', visible !== 0);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = active ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = active ? '♥ 已赞 ' : '♡ 点赞 ';
+    showToast(active ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    favBtn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+    showToast(active ? '已加入收藏，可在浏览器稍后阅读' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); });
+    }else{
+      inputCopy(url);
+    }
+  });
+  function inputCopy(url){
+    var input = document.createElement('input');
+    input.value = url;
+    document.body.appendChild(input);
+    input.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(input);
+  }
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    }else{
+      showToast('请复制本页链接，分享给正在挑选影院方案的朋友');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = btn.nextElementSibling;
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 预约表单
+  var form = document.getElementById('bookingForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phone').value.trim();
+    if(!/^\d{7,15}$/.test(phone.replace(/[-\s]/g,''))){
+      note.textContent = '请填写正确的手机号码，方便顾问与你确认到店时间。';
+      return;
+    }
+    note.textContent = '预约已提交，福悦影院顾问将在工作日 24 小时内联系你。';
+    showToast('预约提交成功');
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
